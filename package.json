@@ -71,7 +71,7 @@
 		"@types/uuid": "^11.0.0",
 		"express": "^5.2.1",
 		"fastify": "^5.0.0",
-		"hono": "^4.6.0",
+		"hono": "^5.0.0",
 		"ioredis": "^5.0.0",
 		"mintlify": "^3.0.98",
 		"postgres": "^3.4.8",
